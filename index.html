@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bakes by Shifa – Handcrafted Cakes & Pastries Made with Love</title>
+  <meta name="description" content="Bakes by Shifa – Custom cakes, cupcakes, macarons & more. Handcrafted with love for every special occasion. Order now!"/>
+  <meta name="keywords" content="custom cakes, bakery, Bakes by Shifa, cupcakes, wedding cakes, birthday cakes"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#menu" onclick="closeMobile()">Our Menu</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+  <a href="#order" onclick="closeMobile()">Order Now</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo"><img src="images/logo.png" alt="Bakes by Shifa Logo"/></a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#menu">Our Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+  </ul>
+  <a href="#order" class="nav-cta">🎂 Order Now</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-blob blob1"></div>
+  <div class="hero-blob blob2"></div>
+  <div class="hero-blob blob3"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✨ Handcrafted with Love</div>
+    <h1>Every Bite Tells a <span>Sweet Story</span></h1>
+    <p>Custom cakes, dreamy cupcakes & artisan pastries – made fresh for your most precious moments. From birthdays to weddings, we bake your memories.</p>
+    <div class="hero-btns">
+      <a href="#order" class="btn-primary">🎂 Order Your Cake</a>
+      <a href="#menu" class="btn-outline">Explore Menu</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><h3>500+</h3><p>Happy Customers</p></div>
+      <div class="stat"><h3>200+</h3><p>Cake Designs</p></div>
+      <div class="stat"><h3>5★</h3><p>Rated Reviews</p></div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-image-wrap">
+      <img src="images/hero_cake.png" alt="Beautiful Custom Cake by Bakes by Shifa"/>
+      <div class="hero-floating-badge badge-1">
+        <span class="icon">🎉</span>
+        <div class="text"><strong>Custom Orders</strong><span>Always Available</span></div>
+      </div>
+      <div class="hero-floating-badge badge-2">
+        <span class="icon">❤️</span>
+        <div class="text"><strong>Made with Love</strong><span>Every single time</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>Custom Cakes</span><span>Birthday Cakes</span><span>Wedding Cakes</span>
+    <span>Cupcakes</span><span>Macarons</span><span>Cookies</span>
+    <span>Pastries</span><span>Celebration Cakes</span><span>Made Fresh Daily</span>
+    <span>Custom Cakes</span><span>Birthday Cakes</span><span>Wedding Cakes</span>
+    <span>Cupcakes</span><span>Macarons</span><span>Cookies</span>
+    <span>Pastries</span><span>Celebration Cakes</span><span>Made Fresh Daily</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories" id="menu">
+  <div class="text-center">
+    <span class="section-tag">What We Bake</span>
+    <h2 class="section-title">Our Delicious <span>Specialities</span></h2>
+    <p class="section-subtitle">From elegant wedding cakes to everyday treats, everything is baked fresh with the finest ingredients.</p>
+  </div>
+  <div class="categories-grid">
+    <div class="cat-card reveal">
+      <span class="cat-icon">🎂</span>
+      <h3>Custom Cakes</h3>
+      <p>Designed just for you</p>
+    </div>
+    <div class="cat-card reveal">
+      <span class="cat-icon">🧁</span>
+      <h3>Cupcakes</h3>
+      <p>Fluffy & frosted to perfection</p>
+    </div>
+    <div class="cat-card reveal">
+      <span class="cat-icon">💍</span>
+      <h3>Wedding Cakes</h3>
+      <p>Your dream cake awaits</p>
+    </div>
+    <div class="cat-card reveal">
+      <span class="cat-icon">🍪</span>
+      <h3>Cookies</h3>
+      <p>Artisan royal iced treats</p>
+    </div>
+    <div class="cat-card reveal">
+      <span class="cat-icon">🥐</span>
+      <h3>Macarons</h3>
+      <p>Parisian-style classics</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="background:var(--cream);">
+  <div class="text-center">
+    <span class="section-tag">Our Creations</span>
+    <h2 class="section-title">A Feast for the <span>Eyes</span></h2>
+    <p class="section-subtitle">Each creation is a masterpiece baked with passion, love and the finest ingredients.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-card featured reveal">
+      <img src="images/hero_cake.png" alt="Signature Celebration Cake" class="gallery-img"/>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <h4>Signature Celebration Cake</h4>
+          <p>Custom floral buttercream design</p>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-card reveal">
+      <img src="images/custom_cake.png" alt="Ombre Birthday Cake" class="gallery-img"/>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <h4>Ombre Birthday Cake</h4>
+          <p>Gold drip with macaron topper</p>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-card reveal">
+      <img src="images/cupcakes.png" alt="Colourful Cupcakes" class="gallery-img"/>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <h4>Rainbow Cupcake Box</h4>
+          <p>Assorted flavours & frostings</p>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-card reveal">
+      <img src="images/macarons.png" alt="French Macarons" class="gallery-img"/>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <h4>French Macarons</h4>
+          <p>Rainbow selection, 12 flavours</p>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-card reveal">
+      <img src="images/cookies.png" alt="Decorated Cookies" class="gallery-img"/>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <h4>Royal Iced Cookies</h4>
+          <p>Custom shapes & designs</p>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-card reveal">
+      <img src="images/wedding_cake.png" alt="Wedding Cake" class="gallery-img"/>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text">
+          <h4>Luxury Wedding Cake</h4>
+          <p>4-tier floral sugar masterpiece</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us" id="about">
+  <div class="why-grid">
+    <div class="why-image reveal">
+      <img src="images/custom_cake.png" alt="About Bakes by Shifa"/>
+    </div>
+    <div>
+      <span class="section-tag">Why Choose Us</span>
+      <h2 class="section-title">Baked with <span>Heart & Soul</span></h2>
+      <p class="section-subtitle">At Bakes by Shifa, every creation is made with premium ingredients, artistic passion, and a whole lot of love. Your celebration deserves nothing less than perfection.</p>
+      <div class="why-features">
+        <div class="why-feat reveal">
+          <div class="why-feat-icon icon-pink">🎨</div>
+          <div>
+            <h4>Fully Custom Designs</h4>
+            <p>Every cake is designed uniquely to match your vision, theme, and style.</p>
+          </div>
+        </div>
+        <div class="why-feat reveal">
+          <div class="why-feat-icon icon-orange">🌿</div>
+          <div>
+            <h4>Premium Ingredients</h4>
+            <p>We use only the finest, freshest ingredients – no compromise on quality.</p>
+          </div>
+        </div>
+        <div class="why-feat reveal">
+          <div class="why-feat-icon icon-purple">⏱️</div>
+          <div>
+            <h4>On-Time Delivery</h4>
+            <p>We understand how important your special moments are – always on time.</p>
+          </div>
+        </div>
+        <div class="why-feat reveal">
+          <div class="why-feat-icon icon-teal">❤️</div>
+          <div>
+            <h4>Made with Love</h4>
+            <p>Every bite tells a story of dedication, craft, and genuine passion for baking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="text-center">
+    <span class="section-tag">Happy Customers</span>
+    <h2 class="section-title">Words that <span>Sweeten Our Day</span></h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <div class="testi-quote">"</div>
+      <p>The custom birthday cake was absolutely stunning! Everyone at the party couldn't stop talking about how beautiful and delicious it was. Shifa is truly talented!</p>
+      <div class="testi-author">
+        <div class="testi-avatar av1">A</div>
+        <div class="testi-name"><strong>Ayesha Fathima</strong><span>Birthday Cake Order</span></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <div class="testi-quote">"</div>
+      <p>Our wedding cake was a dream come true. The sugar flowers looked so real and the taste was even better than it looked. Highly recommended for any special occasion!</p>
+      <div class="testi-author">
+        <div class="testi-avatar av2">R</div>
+        <div class="testi-name"><strong>Rania & Faris</strong><span>Wedding Cake Order</span></div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <div class="testi-quote">"</div>
+      <p>The macarons and cookie boxes were perfect for gifting! So beautifully packaged and the flavours were amazing. Will definitely be ordering again and again!</p>
+      <div class="testi-author">
+        <div class="testi-avatar av3">M</div>
+        <div class="testi-name"><strong>Mehnaz Sultana</strong><span>Macaron & Cookie Box</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section class="order-section" id="order">
+  <div class="order-grid">
+    <div class="order-info">
+      <h2>Ready to Order Your Dream Cake? 🎂</h2>
+      <p>Fill out the form and we'll get back to you within 24 hours to confirm your order. For urgent orders, reach us directly!</p>
+      <div class="order-contact">
+        <a href="tel:9894176893">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Call / WhatsApp</strong>
+            <span>+91 98941 76893</span>
+          </div>
+        </a>
+        <a href="https://instagram.com/bakes_by_shif" target="_blank" rel="noopener">
+          <div class="contact-icon">📸</div>
+          <div>
+            <strong>Instagram</strong>
+            <span>@bakes_by_shif</span>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="order-form reveal">
+      <h3>Place Your Order</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">Your Name</label>
+          <input type="text" id="fname" placeholder="e.g. Ayesha"/>
+        </div>
+        <div class="form-group">
+          <label for="fphone">Phone Number</label>
+          <input type="tel" id="fphone" placeholder="+91 XXXXX XXXXX"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="ftype">Cake Type</label>
+          <select id="ftype">
+            <option value="">Select a type</option>
+            <option>Custom Birthday Cake</option>
+            <option>Wedding Cake</option>
+            <option>Cupcakes Box</option>
+            <option>French Macarons</option>
+            <option>Decorated Cookies</option>
+            <option>Other / Surprise me!</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fdate">Delivery Date</label>
+          <input type="date" id="fdate"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="fmsg">Special Instructions</label>
+        <textarea id="fmsg" placeholder="Describe your dream cake, theme, colours, message on cake..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitOrder()">Send My Order Request 🎂</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Bakes by Shifa"/>
+      <p>Handcrafted cakes & pastries made with love for every occasion. Bringing joy one slice at a time.</p>
+      <div class="social-links">
+        <a href="https://instagram.com/bakes_by_shif" target="_blank" rel="noopener" class="social-link" title="Instagram">📸</a>
+        <a href="https://wa.me/919894176893" target="_blank" rel="noopener" class="social-link" title="WhatsApp">💬</a>
+        <a href="tel:9894176893" class="social-link" title="Call Us">📞</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#order">Order Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><a href="tel:9894176893">📞 +91 98941 76893</a></li>
+        <li><a href="https://wa.me/919894176893" target="_blank">💬 WhatsApp Us</a></li>
+        <li><a href="https://instagram.com/bakes_by_shif" target="_blank">📸 @bakes_by_shif</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Bakes by Shifa. All rights reserved. Made with ❤️</p>
+    <p>@bakes_by_shif</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
